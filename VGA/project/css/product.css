@@ -1,0 +1,277 @@
+:root {
+  --primary: #090c9b;
+  --bg: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' version='1.1' xmlns:xlink='http://www.w3.org/1999/xlink' xmlns:svgjs='http://svgjs.com/svgjs' width='1440' height='560' preserveAspectRatio='none' viewBox='0 0 1440 560'%3e%3cg mask='url(%26quot%3b%23SvgjsMask1066%26quot%3b)' fill='none'%3e%3crect width='1440' height='560' x='0' y='0' fill='rgba(247%2c 247%2c 247%2c 1)'%3e%3c/rect%3e%3cuse xlink:href='%23SvgjsSymbol1073' x='0' y='0'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsSymbol1073' x='720' y='0'%3e%3c/use%3e%3c/g%3e%3cdefs%3e%3cmask id='SvgjsMask1066'%3e%3crect width='1440' height='560' fill='white'%3e%3c/rect%3e%3c/mask%3e%3cpath d='M-1 0 a1 1 0 1 0 2 0 a1 1 0 1 0 -2 0z' id='SvgjsPath1069'%3e%3c/path%3e%3cpath d='M-3 0 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0z' id='SvgjsPath1072'%3e%3c/path%3e%3cpath d='M-5 0 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0z' id='SvgjsPath1070'%3e%3c/path%3e%3cpath d='M2 -2 L-2 2z' id='SvgjsPath1068'%3e%3c/path%3e%3cpath d='M6 -6 L-6 6z' id='SvgjsPath1067'%3e%3c/path%3e%3cpath d='M30 -30 L-30 30z' id='SvgjsPath1071'%3e%3c/path%3e%3c/defs%3e%3csymbol id='SvgjsSymbol1073'%3e%3cuse xlink:href='%23SvgjsPath1067' x='30' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='30' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='30' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='30' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='30' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='30' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='30' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='30' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='30' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='30' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='90' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='90' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1071' x='90' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)' stroke-width='3'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='90' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='90' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='90' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='90' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1071' x='90' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)' stroke-width='3'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='90' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='90' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='150' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='150' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='150' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='150' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='150' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='150' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='150' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='150' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='150' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='150' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='210' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1071' x='210' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)' stroke-width='3'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='210' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='210' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='210' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='210' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='210' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='210' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='210' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='210' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='270' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='270' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='270' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='270' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='270' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='270' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='270' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='270' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='270' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='270' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='330' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1071' x='330' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)' stroke-width='3'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='330' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='330' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='330' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='330' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='330' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='330' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='330' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='330' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='390' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='390' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='390' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='390' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='390' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='390' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1071' x='390' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)' stroke-width='3'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='390' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='390' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='390' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='450' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='450' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='450' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1071' x='450' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)' stroke-width='3'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='450' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='450' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='450' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='450' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='450' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='450' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='510' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='510' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='510' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='510' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='510' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='510' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='510' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1071' x='510' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)' stroke-width='3'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='510' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='510' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='570' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='570' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='570' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='570' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='570' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='570' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='570' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='570' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='570' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='570' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1072' x='630' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='630' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1068' x='630' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='630' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='630' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='630' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='630' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='630' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='630' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='630' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='690' y='30' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='690' y='90' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='690' y='150' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='690' y='210' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='690' y='270' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1069' x='690' y='330' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='690' y='390' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1070' x='690' y='450' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='690' y='510' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3cuse xlink:href='%23SvgjsPath1067' x='690' y='570' stroke='rgba(223%2c 223%2c 222%2c 1)'%3e%3c/use%3e%3c/symbol%3e%3c/svg%3e");
+  color: #484848;
+  /* min-height: 4000px; */
+}
+/* Navbar */
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 15px;
+  background-color: #ffffff;
+  border-bottom: solid 1px #070971;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.navbar .navbar-logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--primary);
+}
+
+.navbar .navbar-nav a {
+  color: #202020;
+  display: inline-block;
+  font-size: 1.3rem;
+  margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+  color: var(--primary);
+}
+
+.navbar .navbar-nav a::after {
+  content: "";
+  display: block;
+  bottom: 0.5rem;
+  border-bottom: 0.1rem solid var(--primary);
+  transform: scaleX(0);
+  transition: 0.2s linear;
+}
+
+.navbar .navbar-nav a:hover::after {
+  transform: scaleX(0.5);
+}
+
+.navbar .navbar-extra a {
+  color: black;
+  margin: 0 0.5rem;
+}
+
+.navbar .navbar-extra a:hover {
+  color: var(--primary);
+}
+
+#hamburger-menu {
+  display: none;
+}
+/*Navbar End*/
+
+/*Title*/
+
+.title {
+  padding: 5rem 15px 1.2rem;
+}
+
+.title h1 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin-bottom: 0.5rem;
+}
+
+/*Items Start*/
+/* .row {
+  display: flex;
+  flex-wrap: wrap;
+} */
+
+.card {
+  width: 1200px;
+  height: 250px;
+  border-radius: 20px;
+  background: #f5f5f5;
+  position: relative;
+  padding: 1.3rem;
+  border: 2px solid #c3c6ce;
+  transition: 0.5s ease-out;
+  overflow: visible;
+  margin: auto;
+  margin-top: 1rem;
+}
+
+.card-details {
+  color: black;
+  height: 100%;
+  gap: 0.5em;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end; /* Align items to the bottom */
+}
+
+.card-details .btn-holder {
+  margin-bottom: 0;
+}
+
+.left-content {
+  display: flex;
+  align-items: flex-start;
+}
+
+.container .btn-holder {
+  justify-content: flex-end;
+  display: flex;
+}
+.text-date {
+  font-size: 0.9em;
+  font-weight: 400;
+}
+.text-body {
+  color: #686868;
+  font-size: 0.8em;
+  font-weight: 300;
+}
+
+.harga {
+  text-align: right;
+  font-size: 1.3em;
+  margin-top: 0em;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.btn-shop .btn-reduce {
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn-shop:hover {
+  background: rgb(178, 231, 241);
+}
+
+.text-title {
+  font-size: 1.7em;
+  font-weight: 700;
+  display: inline-block;
+  margin-right: 1em;
+  margin-left: 0.5em;
+  margin-top: 0em;
+}
+
+.right-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 0.5em;
+}
+
+.total {
+  font-size: x-large;
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  background-color: #eaf2f8;
+  padding: 10px;
+  color: #333;
+  font-weight: bold;
+}
+/*Items End*/
+
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 75%;
+  }
+
+  #hamburger-menu {
+    display: inline-block;
+  }
+
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    width: 30rem;
+    height: 100vh;
+    background-color: #f0f0f0;
+    transition: 0.3s;
+  }
+
+  .navbar .navbar-nav.active {
+    right: 0;
+    border-left: 0.1rem solid var(#090c9b);
+    border-top: 0.1rem solid var(#090c9b);
+  }
+
+  .navbar .navbar-nav a {
+    display: block;
+    margin: 1.5rem;
+    padding: 0.5rem;
+    font-size: 1.4rem;
+  }
+
+  .navbar .navbar-nav a:hover::after {
+    transform-origin: 0 0;
+  }
+
+  .navbar .navbar-nav a:hover::after {
+    transform: scaleX(0.2);
+  }
+
+  .card {
+    max-width: 75%;
+  }
+
+  .card-details {
+    flex-direction: row; /* Change flex-direction to row for smaller screens */
+    align-items: center; /* Adjust alignment for smaller screens */
+  }
+
+  .left-content {
+    margin-right: 1em; /* Add margin for spacing on smaller screens */
+  }
+
+  .text-title {
+    margin-right: 0.5em; /* Adjust margin for smaller screens */
+  }
+
+  .harga {
+    text-align: left; /* Adjust text alignment for smaller screens */
+  }
+  .btn-shop {
+    width: 35px;
+    height: 35px;
+  }
+}
+/* Mobile */
+@media screen and (max-width: 450px) {
+  html {
+    font-size: 60%;
+  }
+  .btn-shop {
+    width: 35px;
+    height: 35px;
+  }
+}

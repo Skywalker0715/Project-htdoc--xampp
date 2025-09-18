@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form UTS Beta Suryani</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Formulir pendaftaran -->
+        <form class="register-form">
+            <!-- Judul formulir -->
+            <h2>Register</h2>
+            <!-- Instruksi kepada pengguna -->
+            <p>Please fill in this form to create an account.</p>
+            <!-- Label dan input untuk email -->
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter Email" required>
+            
+            <!-- Label dan input untuk password -->
+            <label for="psw">Password</label>
+            <input type="password" id="psw" name="psw" placeholder="Enter Password" required>
+            
+            <!-- Label dan input untuk konfirmasi password -->
+            <label for="psw-repeat">Repeat Password</label>
+            <input type="password" id="psw-repeat" name="psw-repeat" placeholder="Repeat Password" required>
+            
+            <p>By creating an account you agree to our <a href="#">Terms & Privacy</a>.</p>
+            <!-- Tombol untuk mengirimkan form -->
+            <button type="submit" class="registerbtn">Register</button>
+            
+            <!-- Link untuk pengguna yang sudah memiliki akun -->
+            <div class="signin">
+                <p>Already have an account? <a href="#">Sign in</a>.</p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

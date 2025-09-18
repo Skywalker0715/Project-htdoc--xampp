@@ -1,0 +1,171 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e5e5e6;
+    margin: 0;
+    padding: 0;
+    padding-top: 56px; /* Tetap sama */
+}
+
+.container {
+    margin-top: 20px;
+}
+
+.navbar {
+    background-color:  #343a40;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1030;
+}
+
+.navbar .navbar-brand, .navbar .navbar-nav .nav-link {
+    color: #fdfdfd;
+}
+
+.navbar .navbar-brand:hover, .navbar .navbar-nav .nav-link:hover {
+    color: #fbfbfb;
+}
+
+.section {
+    padding: 60px 0;
+    background-color: #e5e5e6;
+    margin-bottom: 20px;
+}
+
+.section:nth-child(even) {
+    background-color: #e9ecef;
+}
+
+footer {
+    background-color: #e5e5e6;
+    color: #fff;
+    padding: 20px 0;
+    width: 100%;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #555;
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.carousel-item img {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.embed-responsive-16by9 {
+    padding-bottom: 56.25%;
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.book-card {
+    height: 100%;
+}
+
+.book-card .card-body {
+    flex-grow: 1;
+}
+
+.book-card {
+    height: 100%;
+}
+.book-card img {
+    height: 200px;
+    object-fit: cover;
+}
+.scroll-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+}
+
+/* Styling for About Us section */
+.about-section {
+    background-color: #f0f0f0; /* Warna latar belakang khusus untuk About Us */
+    padding: 40px 0;
+    border-top: 2px solid #007bff; /* Garis pembatas atas */
+    border-bottom: 2px solid #007bff; /* Garis pembatas bawah */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center; /* Tengahkan konten */
+}
+
+.about-section h2 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.about-section .row {
+    justify-content: center; /* Sejajarkan isi konten */
+}
+
+.about-section .card {
+    margin-bottom: 20px;
+}
+
+/* Styling for Contact Us section */
+.contact-section {
+    background-color: #f0f0f0; /* Warna latar belakang khusus untuk Contact Us */
+    padding: 40px 0;
+    border-top: 2px solid #007bff; /* Garis pembatas atas */
+    border-bottom: 2px solid #007bff; /* Garis pembatas bawah */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center; /* Tengahkan konten */
+}
+
+.contact-section h2 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Styling for Comments section */
+.comment-section {
+    background-color: #f0f0f0; /* Warna latar belakang khusus untuk Comments */
+    padding: 40px 0;
+    border-top: 2px solid #007bff; /* Garis pembatas atas */
+    border-bottom: 2px solid #007bff; /* Garis pembatas bawah */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center; /* Tengahkan konten */
+}
+
+.comment-section h2 {
+    color: #333;
+    margin-bottom: 30px;
+}
+.btn-login {
+    background-color: #4799e0; /* Warna latar belakang hijau */
+    border-color: #cde1d2; /* Warna border sesuai dengan latar belakang */
+}
+
+.btn-login:hover {
+    background-color:  #4799e0; /* Warna latar belakang hover */
+    border-color:  #4799e0; /* Warna border hover */
+}
+

@@ -1,0 +1,110 @@
+body {
+    /* Mengatur font yang digunakan untuk seluruh halaman */
+    font-family: 'Lucida Sans', sans-serif;
+    /* Mengatur warna latar belakang halaman */
+    background-color: #f2f2f2;
+    /* Mengatur halaman agar menggunakan flexbox untuk pusat elemen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Mengatur tinggi halaman penuh */
+    height: 100vh;
+    /* Menghapus margin default dari body */
+    margin: 0;
+}
+
+.container {
+    /* Mengatur warna latar belakang kontainer */
+    background-color: #fff;
+    /* Menambahkan padding di dalam kontainer */
+    padding: 20px;
+    /* Membuat sudut kontainer menjadi melengkung */
+    border-radius: 8px;
+    /* Menambahkan bayangan ke kontainer */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Mengatur lebar kontainer penuh */
+    width: 100%;
+    /* Mengatur lebar maksimal kontainer */
+    max-width: 400px;
+}
+
+.register-form h2 {
+    /* Menambahkan margin bawah pada heading */
+    margin-bottom: 20px;
+    /* Mengatur ukuran font heading */
+    font-size: 24px;
+    /* Mengatur teks heading agar rata tengah */
+    text-align: center;
+    
+    
+}
+
+.register-form p {
+    /* Menambahkan margin atas dan bawah pada paragraf */
+    margin: 8px 0;
+    /* Mengatur ukuran font paragraf */
+    font-size: 14px;
+    /* Mengatur warna teks paragraf */
+    color: #555;
+}
+
+.register-form label {
+    /* Mengatur label agar tampil sebagai blok */
+    display: block;
+    /* Menambahkan margin pada label */
+    margin: 10px 0 5px;
+}
+
+.register-form input[type="email"],
+.register-form input[type="password"] {
+    /* Mengatur lebar input penuh */
+    width: 100%;
+    /* Menambahkan padding di dalam input */
+    padding: 10px;
+    /* Menambahkan margin pada input */
+    margin: 5px 0 20px;
+    /* Mengatur border input */
+    border: 1px solid #ccc;
+    /* Membuat sudut input menjadi melengkung */
+    border-radius: 4px;
+    /* Mengatur box sizing agar termasuk padding dan border */
+    box-sizing: border-box;
+}
+
+.register-form a {
+    /* Mengatur warna link */
+    color: dodgerblue;
+}
+
+.register-form .registerbtn {
+    /* Mengatur warna latar belakang tombol */
+    background-color: #4CAF50;
+    /* Mengatur warna teks tombol */
+    color: white;
+    /* Menambahkan padding di dalam tombol */
+    padding: 14px 20px;
+    /* Menambahkan margin pada tombol */
+    margin: 8px 0;
+    /* Menghilangkan border tombol */
+    border: none;
+    /* Mengatur kursor pada tombol saat hover */
+    cursor: pointer;
+    /* Mengatur lebar tombol penuh */
+    width: 100%;
+    /* Mengatur opasitas tombol */
+    opacity: 0.9;
+    /* Membuat sudut tombol menjadi melengkung */
+    border-radius: 4px;
+}
+
+.register-form .registerbtn:hover {
+    /* Mengatur opasitas tombol saat dihover */
+    opacity: 1;
+}
+
+.signin {
+    /* Mengatur teks agar rata tengah */
+    text-align: center;
+    /* Menambahkan margin atas pada div signin */
+    margin-top: 10px;
+}
